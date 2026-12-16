@@ -1,0 +1,45 @@
+Exact input rank 5
+LAPACK (3, 12, 0) scale exponents [-360  440 -759  639 -958   41 -559 -160  240]
+Different entries (zero-based), input, returned, reapplied
+(4, 0) 2.409919865102884e-181 0.0 0.25
+returned exact rank 6 characteristic polynomial lambda**3*(lambda**6 - 9*lambda**5 + 36*lambda**4 - 75*lambda**3 + 81*lambda**2 - 39*lambda + 4)
+Singular values [4.31688473e+00 2.88139926e+00 2.35309110e+00 2.33581650e+00
+ 2.26327628e+00 9.51241550e-02 2.55204219e-16 1.06797127e-16
+ 1.90942774e-17]
+Eigenvalues [ 2.28220841e+00+1.88184209j  2.28220841e+00-1.88184209j
+  1.37491414e+00+0.51620315j  1.37491414e+00-0.51620315j
+  1.54891485e+00+0.j          1.36840047e-01+0.j
+ -7.93029182e-16+0.j          4.15348296e-16+0.j
+  2.31012479e-16+0.j        ]
+reapplied exact rank 5 characteristic polynomial lambda**4*(lambda**5 - 9*lambda**4 + 36*lambda**3 - 74*lambda**2 + 76*lambda - 31)
+Singular values [4.31885994e+00 2.89857022e+00 2.38324109e+00 2.33631737e+00
+ 2.22092830e+00 4.14366716e-16 1.75651824e-16 8.78489516e-17
+ 9.83317450e-18]
+Eigenvalues [ 2.30972278e+00+1.96346001e+00j  2.30972278e+00-1.96346001e+00j
+  1.45957585e+00+4.21728279e-01j  1.45957585e+00-4.21728279e-01j
+  1.46140274e+00+0.00000000e+00j -4.83897058e-16+0.00000000e+00j
+  2.13619970e-16+0.00000000e+00j -1.14757094e-16+4.26334491e-17j
+ -1.14757094e-16-4.26334491e-17j]
+Mismatch reproduced. Input and final entries are all representable.
+LAPACK (3, 12, 0) scale exponents [-360  440 -759  639 -958   41 -559 -160  240]
+Different entries (zero-based), input, returned, reapplied
+(4, 0) 2.409919865102884e-181 0.0 0.25
+returned exact rank 6 characteristic polynomial lambda**3*(lambda**6 - 9*lambda**5 + 36*lambda**4 - 75*lambda**3 + 81*lambda**2 - 39*lambda + 4)
+Singular values [4.31688473e+00 2.88139926e+00 2.35309110e+00 2.33581650e+00
+ 2.26327628e+00 9.51241550e-02 2.55204219e-16 1.06797127e-16
+ 1.90942774e-17]
+Eigenvalues [ 2.28220841e+00+1.88184209j  2.28220841e+00-1.88184209j
+  1.37491414e+00+0.51620315j  1.37491414e+00-0.51620315j
+  1.54891485e+00+0.j          1.36840047e-01+0.j
+ -7.93029182e-16+0.j          4.15348296e-16+0.j
+  2.31012479e-16+0.j        ]
+reapplied exact rank 5 characteristic polynomial lambda**4*(lambda**5 - 9*lambda**4 + 36*lambda**3 - 74*lambda**2 + 76*lambda - 31)
+Singular values [4.31885994e+00 2.89857022e+00 2.38324109e+00 2.33631737e+00
+ 2.22092830e+00 4.14366716e-16 1.75651824e-16 8.78489516e-17
+ 9.83317450e-18]
+Eigenvalues [ 2.30972278e+00+1.96346001e+00j  2.30972278e+00-1.96346001e+00j
+  1.45957585e+00+4.21728279e-01j  1.45957585e+00-4.21728279e-01j
+  1.46140274e+00+0.00000000e+00j -4.83897058e-16+0.00000000e+00j
+  2.13619970e-16+0.00000000e+00j -1.14757094e-16+4.26334491e-17j
+ -1.14757094e-16-4.26334491e-17j]
+Mismatch reproduced. Input and final entries are all representable.

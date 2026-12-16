@@ -1,0 +1,25 @@
+Linux x86_64 Python 3.12.16 NumPy 2.3.5 SciPy 1.17.0 SymPy 1.14.0
+5 by 5, rank 2. Correction spectral norm 16810143.500221, lower bound at tolerance 0.01 16693953.868186.
+Relative Frobenius error 0.003025776, spectral error 0.003906298.
+Z =
+[[ 1.00000000e+00  0.00000000e+00  1.52587891e-05  5.96046448e-08
+   0.00000000e+00]
+ [ 0.00000000e+00  1.00000000e+00  3.90625000e-03  0.00000000e+00
+   5.96046448e-08]
+ [ 6.55360000e+04  0.00000000e+00  1.00000000e+00  3.90625000e-03
+   0.00000000e+00]
+ [ 1.67772160e+07 -6.55360000e+04  0.00000000e+00  1.00000000e+00
+  -3.90625000e-03]
+ [ 0.00000000e+00  1.67772160e+07  6.55360000e+04  0.00000000e+00
+   1.00000000e+00]]
+Exact checks passed 1104
+LAPACK deviations (n, rank, g, precision, differing entries, exact rank of output) [(19, 10, 12, 'float32', np.int64(1), 11)]
+precision scaling cases SVD_matches CPQR_matches
+float32 LAPACK 856 856 856
+float32 one_pass 856 856 856
+float32 raw 856 496 497
+float32 support 856 856 856
+float64 LAPACK 1104 1104 1104
+float64 one_pass 1104 1104 1104
+float64 raw 1104 787 787
+float64 support 1104 1104 1104

@@ -1,0 +1,67 @@
+SLICOT unique 14
+AC1 (5, 5) max 1.132
+duplicate AC2 AC1
+AC3 (5, 5) max 5.2
+AC4 (4, 4) max 150.0
+AC5 (4, 4) max 1.0
+AC6 (7, 7) max 25.0
+AC7 (9, 9) max 30.0
+AC8 (9, 9) max 50.0
+AC9 (10, 10) max 50.0
+AC11 (5, 5) max 43.223
+AC12 (4, 4) max 49.5146
+AC15 (4, 4) max 6.37
+duplicate AC16 AC15
+AC17 (4, 4) max 5.555
+HE1 (4, 4) max 4.0208
+HE2 (4, 4) max 4.2277
+HE3 (8, 8) max 9.81
+REA1 (4, 4) max 6.715
+REA2 (4, 4) max 6.715
+REA4 (8, 8) max 0.6457
+DIS2 (3, 3) max 7.0
+DIS3 (6, 6) max 8.0
+DIS4 (6, 6) max 4.0
+DIS5 (4, 4) max 1.0033
+TG1 (10, 10) max 1054.85
+AGS (12, 12) max 188.0
+BDT1 (11, 11) max 0.0572
+MFP (4, 4) max 2.1407
+UWV (8, 8) max 4100.0
+PAS (5, 5) max 274921.63
+PSM (7, 7) max 12.5
+NN1 (3, 3) max 13.0
+NN2 (2, 2) max 1.0
+NN3 (4, 4) max 3.0
+NN4 (4, 4) max 4.75
+NN5 (7, 7) max 255.0
+NN6 (9, 9) max 3700.0
+duplicate NN7 NN6
+NN8 (3, 3) max 1.0
+NN9 (5, 5) max 1.0
+NN10 (8, 8) max 7.0
+NN12 (6, 6) max 1.0
+NN13 (6, 6) max 9.0
+duplicate NN14 NN13
+NN15 (3, 3) max 79.285
+NN16 (8, 8) max 4.84
+NN17 (3, 3) max 3.0
+DLR1 (10, 10) max 188.4411
+ac10_A (55, 55) max 16000000.0
+ac13_14_A (40, 40) max 512.0
+ac13_14_Ag (28, 28) max 512.0
+ac18_A (10, 10) max 169.01860222050735
+bdt2_A (82, 82) max 16.89487122213026
+duplicate cbm_A beam.mat
+duplicate cdp_A CDplayer.mat
+dlr2_3_A (40, 40) max 18967.073841
+he6_A (20, 20) max 32.1036071777344
+duplicate he7_A he6_A
+ih_A (21, 21) max 1
+duplicate iss1_2_A iss.mat
+je1_A (30, 30) max 12000.0
+je2_3_A_Hinf (24, 24) max 919582.4378828143
+je2_3_A_je2 (21, 21) max 919582.4378828143
+duplicate lah_A build.mat
+duplicate tl_A tline.mat
+Total 69

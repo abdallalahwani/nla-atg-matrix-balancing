@@ -1,0 +1,19 @@
+issue23 scipy_run (3, 12, 0) [747   0   0] mismatch [[0, 0]]
+ranks (input, output, reapplied) 3 3 3 det(A),det(B),det(C) 1e-200 1e-220 1e-200
+issue23 system_run (3, 12, 0) [747   0   0] mismatch [[0, 0]]
+ranks (input, output, reapplied) 3 3 3 det(A),det(B),det(C) 1e-200 1e-220 1e-200
+variation3 scipy_run (3, 12, 0) [600   0   0] mismatch [[0, 0]]
+ranks (input, output, reapplied) 2 3 2 det(A),det(B),det(C) 0.0 2.409919865102884e-181 0.0
+variation3 system_run (3, 12, 0) [600   0   0] mismatch [[0, 0]]
+ranks (input, output, reapplied) 2 3 2 det(A),det(B),det(C) 0.0 2.409919865102884e-181 0.0
+variation2 scipy_run (3, 12, 0) [750   0] mismatch [[0, 0]]
+ranks (input, output, reapplied) 1 2 1 det(A),det(B),det(C) 0.0 -4.909093465297727e-91 0.0
+variation2 system_run (3, 12, 0) [750   0] mismatch [[0, 0]]
+ranks (input, output, reapplied) 1 2 1 det(A),det(B),det(C) 0.0 -4.909093465297727e-91 0.0
+ATG scipy_run (3, 12, 0) [ 155 -564  872   93] mismatch [[0, 2]]
+ranks (input, output, reapplied) 3 4 3 det(A),det(B),det(C) 0.0 1.0 0.0
+ATG system_run (3, 12, 0) [ 155 -564  872   93] mismatch [[0, 2]]
+ranks (input, output, reapplied) 3 4 3 det(A),det(B),det(C) 0.0 1.0 0.0
+SciPy eigvals of original 4x4 [3.13944766e-97+2.71898045e-97j 3.13944766e-97-2.71898045e-97j
+ 7.43619205e-98+0.00000000e+00j 2.34083818e-97+0.00000000e+00j]
+{'total': 1200, 'different_scales': 1151, 'single_unequal': 253, 'double_unequal': 0, 'direct_SVD_errors': 91, 'direct_QR_errors': 91, 'reapplied_SVD_errors': 0, 'reapplied_QR_errors': 0, 'fp64_to_fp32_SVD_errors': 0, 'fp64_to_fp32_QR_errors': 0}

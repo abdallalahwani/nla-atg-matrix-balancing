@@ -1,0 +1,39 @@
+ATG float64 SciPy
+Exponents [ 155 -564  872   93]
+Input rank 3 output rank 4 one-pass rank 3
+Output (1,3), required (1,3) -0.0 -0.125
+Output characteristic polynomial (lambda - 1)*(lambda**3 - 3*lambda**2 + 4*lambda - 1)
+Input and one-pass polynomial lambda*(lambda - 1)*(lambda**2 - 3*lambda + 4)
+Minimum abs eigenvalue in output 0.31767219617198056
+Smallest singular value, output and one-pass 0.048415849344851186 6.949749353935896e-18
+Out of 24 permutations, changed entries (case count), exact rank changes, raw balanced SVD/CPQR errors, one-pass SVD/CPQR errors
+6 6 6 6 0 0
+ATG float32 SciPy
+Exponents [   3 -100  102  -15]
+Input rank 3 output rank 4 one-pass rank 3
+Output (1,3), required (1,3) -0.0 -0.03125
+Output characteristic polynomial (lambda - 1)*(lambda**3 - 3*lambda**2 + 4*lambda - 1)
+Input and one-pass polynomial lambda*(lambda - 1)*(lambda**2 - 3*lambda + 4)
+Minimum abs eigenvalue in output 0.31767207
+Smallest singular value, output and one-pass 0.013524741 4.614603e-08
+Out of 24 permutations, changed entries (case count), exact rank changes, raw balanced SVD/CPQR errors, one-pass SVD/CPQR errors
+6 6 6 6 0 0
+ATG float64 system
+Exponents [ 155 -564  872   93]
+Input rank 3 output rank 4 one-pass rank 3
+Output (1,3), required (1,3) -0.0 -0.125
+Output characteristic polynomial (lambda - 1)*(lambda**3 - 3*lambda**2 + 4*lambda - 1)
+Input and one-pass polynomial lambda*(lambda - 1)*(lambda**2 - 3*lambda + 4)
+Minimum abs eigenvalue in output 0.31767219617198056
+Smallest singular value, output and one-pass 0.048415849344851186 6.949749353935896e-18
+Out of 24 permutations, changed entries (case count), exact rank changes, raw balanced SVD/CPQR errors, one-pass SVD/CPQR errors
+6 6 6 6 0 0
+directed Laplacian float64 SciPy
+Out of 24 permutations, changed entries (case count), exact rank changes, raw balanced SVD/CPQR errors, one-pass SVD/CPQR errors
+12 12 12 12 0 0
+directed Laplacian float32 SciPy
+Out of 24 permutations, changed entries (case count), exact rank changes, raw balanced SVD/CPQR errors, one-pass SVD/CPQR errors
+12 12 12 12 0 0
+directed Laplacian float64 system
+Out of 24 permutations, changed entries (case count), exact rank changes, raw balanced SVD/CPQR errors, one-pass SVD/CPQR errors
+12 12 12 12 0 0
